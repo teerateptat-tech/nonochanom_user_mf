@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_menu"
+        android:icon="@drawable/home"
+        android:title="@string/menu" />
+
+    <item
+        android:id="@+id/nav_history"
+        android:icon="@drawable/history"
+        android:title="@string/history" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/user_3917711"
+        android:title="@string/profile" />
+</menu>
